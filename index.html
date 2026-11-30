@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>بصمة وطن.. وأثر أسرة 🇸🇦</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  background: #fbfcf8;
+  color: #284638;
+  overflow-x: hidden;
+}
+
+:root {
+  --green: #07583e;
+  --dark: #063c2d;
+  --gold: #c5a45d;
+  --cream: #f5f5ec;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 680px;
+  background:
+    radial-gradient(circle at 10% 20%, #ffffff16 0 2px, transparent 3px),
+    radial-gradient(circle at 90% 80%, #ffffff15 0 3px, transparent 4px),
+    linear-gradient(140deg,#063b2d,#08734e,#064b36);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 65px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero:before {
+  content: "✦";
+  position: absolute;
+  font-size: 250px;
+  color: #d6bd7c15;
+  top: -70px;
+  right: 4%;
+}
+
+.hero:after {
+  content: "✧";
+  position: absolute;
+  font-size: 280px;
+  color: #d6bd7c18;
+  bottom: -100px;
+  left: 5%;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 850px;
+}
+
+.flag {
+  font-size: 65px;
+  margin-bottom: 15px;
+}
+
+.label {
+  display: inline-block;
+  border: 1px solid #ffffff70;
+  padding: 7px 25px;
+  border-radius: 30px;
+  color: #ecd79f;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-size: clamp(45px, 8vw, 82px);
+  line-height: 1.35;
+  font-weight: 900;
+}
+
+.hero h1 span {
+  color: #e9d092;
+}
+
+.hero p {
+  font-size: clamp(18px, 3vw, 23px);
+  line-height: 2;
+  color: #e9f1e9;
+  margin: 18px 0 30px;
+}
+
+.main-btn {
+  display: inline-block;
+  background: #e7cf8c;
+  color: #16432f;
+  text-decoration: none;
+  padding: 16px 42px;
+  border-radius: 40px;
+  font-size: 20px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.main-btn:hover {
+  transform: translateY(-5px);
+  background: white;
+}
+
+.teacher {
+  margin-top: 35px;
+  color: #e7d49e;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+/* NAVIGATION */
+
+.nav {
+  background: white;
+  padding: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+  box-shadow: 0 3px 15px #00000008;
+}
+
+.nav a {
+  color: var(--green);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+.nav a:hover {
+  color: var(--gold);
+}
+
+/* SECTIONS */
+
+section {
+  padding: 85px 20px;
+}
+
+.container {
+  width: min(1100px, 100%);
+  margin: auto;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.heading small {
+  color: var(--gold);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.heading h2 {
+  color: var(--green);
+  font-size: clamp(30px, 5vw, 43px);
+  font-weight: 900;
+  margin: 5px 0;
+}
+
+.heading p {
+  color: #849188;
+  font-size: 17px;
+}
+
+/* ABOUT */
+
+.about {
+  background: white;
+}
+
+.about-box {
+  background: #f4f7f1;
+  border: 1px solid #e5ece3;
+  border-radius: 28px;
+  padding: 45px;
+  text-align: center;
+}
+
+.about-box > p {
+  font-size: 21px;
+  line-height: 2.1;
+  max-width: 850px;
+  margin: auto;
+}
+
+.goals {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 17px;
+  margin-top: 35px;
+}
+
+.goal {
+  background: white;
+  border-radius: 20px;
+  padding: 25px 10px;
+  color: var(--green);
+  font-size: 18px;
+  font-weight: 800;
+  transition: .3s;
+}
+
+.goal:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px #00000009;
+}
+
+.goal span {
+  display: block;
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+/* PARTICIPATION */
+
+.participation {
+  background: #f2f6f0;
+}
+
+.form-box {
+  max-width: 730px;
+  margin: auto;
+  padding: 40px;
+  background: white;
+  border-radius: 27px;
+  box-shadow: 0 12px 40px #123d2610;
+}
+
+.form-group {
+  margin-bottom: 25px;
+}
+
+.form-box label {
+  display: block;
+  color: var(--green);
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.form-box input,
+.form-box textarea {
+  width: 100%;
+  padding: 17px;
+  border: 1px solid #e0e9df;
+  border-radius: 14px;
+  background: #fbfcfa;
+  font-family: inherit;
+  font-size: 17px;
+  outline: none;
+  transition: .3s;
+}
+
+.form-box input:focus,
+.form-box textarea:focus {
+  border-color: var(--green);
+  box-shadow: 0 0 0 3px #07583e12;
+}
+
+.form-box textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.form-box input::placeholder,
+.form-box textarea::placeholder {
+  color: #a5b1a7;
+}
+
+.submit {
+  width: 100%;
+  border: none;
+  background: var(--green);
+  color: white;
+  padding: 17px;
+  font-size: 20px;
+  font-family: inherit;
+  font-weight: 800;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.submit:hover {
+  background: var(--dark);
+  transform: translateY(-3px);
+}
+
+.success {
+  display: none;
+  text-align: center;
+  background: #edf7ed;
+  color: var(--green);
+  padding: 22px;
+  border-radius: 15px;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* WALL */
+
+.wall {
+  background: white;
+}
+
+.counter {
+  width: fit-content;
+  margin: 0 auto 40px;
+  padding: 14px 30px;
+  background: #f2f6ef;
+  border-radius: 40px;
+  color: var(--green);
+  font-size: 19px;
+  font-weight: 800;
+}
+
+.counter strong {
+  color: var(--gold);
+  font-size: 27px;
+  margin: 0 7px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 22px;
+}
+
+.card {
+  background: #fafbf7;
+  border: 1px solid #e7ece4;
+  border-radius: 22px;
+  padding: 27px;
+  position: relative;
+  transition: .3s;
+  animation: appear .5s ease;
+  overflow-wrap: anywhere;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px #00000009;
+}
+
+.card:before {
+  content: "✦";
+  position: absolute;
+  left: 22px;
+  top: 15px;
+  color: var(--gold);
+  font-size: 25px;
+}
+
+.card h3 {
+  color: var(--green);
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.card .parent {
+  color: #aa8b4d;
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.card .message {
+  font-size: 17px;
+  color: #52655a;
+  line-height: 2;
+  white-space: pre-wrap;
+}
+
+.empty {
+  grid-column: 1/-1;
+  text-align: center;
+  padding: 40px;
+  color: #8b998e;
+  background: #f8faf6;
+  border-radius: 20px;
+  font-size: 18px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #063d2d;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+footer .flag {
+  font-size: 40px;
+}
+
+footer h3 {
+  color: #e8d094;
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+footer p {
+  color: #e0ebe2;
+  font-size: 17px;
+}
+
+footer .credit {
+  margin-top: 25px;
+  color: #e8d094;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE */
+
+@media(max-width:700px) {
+  .hero {
+    min-height: 590px;
+  }
+
+  .nav {
+    gap: 18px;
+  }
+
+  .goals {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .about-box,
+  .form-box {
+    padding: 25px 18px;
+  }
+
+  section {
+    padding: 60px 17px;
+  }
+
+  .about-box > p {
+    font-size: 18px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- الرئيسية -->
+
+<header class="hero">
+
+  <div class="hero-content">
+
+    <div class="flag">🇸🇦</div>
+
+    <div class="label">مبادرة وطنية مجتمعية</div>
+
+    <h1>
+      بصمة وطن..<br>
+      <span>وأثر أسرة</span>
+    </h1>
+
+    <p>
+      لأن حب الوطن يبدأ من الأسرة،<br>
+      ويكبر في نفوس أبنائنا وبناتنا.
+    </p>
+
+    <a href="#participation" class="main-btn">
+      اترك بصمتك الوطنية ✨
+    </a>
+
+    <div class="teacher">
+      إعداد وتنفيذ: أ. عايشه المطيري
+    </div>
+
+  </div>
+
+</header>
+
+<!-- شريط التنقل -->
+
+<nav class="nav">
+  <a href="#about">عن المبادرة</a>
+  <a href="#participation">شاركنا بصمتك</a>
+  <a href="#wall">حائط المشاركات</a>
+</nav>
+
+<!-- عن المبادرة -->
+
+<section class="about" id="about">
+
+  <div class="container">
+
+    <div class="heading">
+      <small>معًا نبني جيلًا يعتز بوطنه</small>
+      <h2>عن المبادرة</h2>
+      <p>أسرة واعية.. ووطن يزدهر</p>
+    </div>
+
+    <div class="about-box">
+
+      <p>
+        مبادرة «بصمة وطن.. وأثر أسرة» تهدف إلى تعزيز
+        الانتماء الوطني لدى الطالبات، وإبراز دور الأسرة
+        في غرس حب الوطن والاعتزاز بهويته وقيمه،
+        من خلال مشاركة كلمات تعبّر عن مشاعر الفخر
+        والولاء للوطن الغالي.
+      </p>
+
+      <div class="goals">
+
+        <div class="goal">
+          <span>🇸🇦</span>
+          حب الوطن
+        </div>
+
+        <div class="goal">
+          <span>🤝</span>
+          الشراكة الأسرية
+        </div>
+
+        <div class="goal">
+          <span>🌱</span>
+          غرس القيم
+        </div>
+
+        <div class="goal">
+          <span>💚</span>
+          الاعتزاز بالهوية
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- المشاركة -->
+
+<section class="participation" id="participation">
+
+  <div class="container">
+
+    <div class="heading">
+      <small>لكل أسرة بصمة تستحق أن تروى</small>
+      <h2>شاركنا بصمتك الوطنية</h2>
+      <p>ننتظر كلماتكم التي تعبّر عن حبكم لوطننا الغالي 🇸🇦</p>
+    </div>
+
+    <div class="form-box">
+
+      <form id="form">
+
+        <div class="form-group">
+          <label>اسم ولي الأمر</label>
+          <input
+            type="text"
+            id="parent"
+            placeholder="اكتب اسم ولي الأمر"
+            maxlength="60"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label>اسم الطالبة</label>
+          <input
+            type="text"
+            id="student"
+            placeholder="اكتب اسم الطالبة"
+            maxlength="60"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label>بصمتكم الوطنية 💚</label>
+          <textarea
+            id="message"
+            placeholder="بكلماتكم، كيف تغرس أسرتكم حب الوطن في نفوس أبنائها؟"
+            maxlength="600"
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="submit">
+          إرسال المشاركة 🇸🇦
+        </button>
+
+      </form>
+
+      <div class="success" id="success">
+        🎉 شكرًا لكم! وصلت بصمتكم الوطنية بنجاح.
+        <br>
+        معًا نغرس حب الوطن في الأجيال القادمة 💚
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- حائط المشاركات -->
+
+<section class="wall" id="wall">
+
+  <div class="container">
+
+    <div class="heading">
+      <small>كل كلمة تصنع أثرًا</small>
+      <h2>حائط البصمات الوطنية</h2>
+      <p>هنا تلتقي بصمات أسرنا حبًا واعتزازًا بالوطن</p>
+    </div>
+
+    <div class="counter">
+      عدد الأسر المشاركة
+      <strong id="count">0</strong>
+      أسرة
+    </div>
+
+    <div class="cards" id="cards">
+
+      <div class="empty">
+        🇸🇦 ننتظر أولى بصماتكم الوطنية...
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- النهاية -->
+
+<footer>
+
+  <div class="flag">🇸🇦</div>
+
+  <h3>وطنٌ ننتمي إليه، وأجيالٌ تبنيه</h3>
+
+  <p>دام عزك يا وطن 💚</p>
+
+  <div class="credit">
+    إعداد وتنفيذ<br>
+    أ. عايشه المطيري
+  </div>
+
+</footer>
+
+<!-- Firebase SDK -->
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+<script>
+
+// بيانات مشروع Firebase الجديد
+
+const firebaseConfig = {
+  apiKey: "AIzaSyB8bZPJ6GU7QChDvRgiPb_ASokl2YLdkc0",
+  authDomain: "national-footprint.firebaseapp.com",
+  projectId: "national-footprint",
+  storageBucket: "national-footprint.firebasestorage.app",
+  messagingSenderId: "990806418091",
+  appId: "1:990806418091:web:254bd3eb1f822915268dee"
+};
+
+// تشغيل Firebase
+
+firebase.initializeApp(firebaseConfig);
+
+const db = firebase.firestore();
+
+const collection = db.collection("nationalFootprints");
+
+// عناصر الموقع
+
+const form = document.getElementById("form");
+const cards = document.getElementById("cards");
+const count = document.getElementById("count");
+const success = document.getElementById("success");
+
+// إرسال المشاركة
+
+form.addEventListener("submit", async function(e) {
+
+  e.preventDefault();
+
+  const parent = document.getElementById("parent").value.trim();
+  const student = document.getElementById("student").value.trim();
+  const message = document.getElementById("message").value.trim();
+
+  if (!parent || !student || !message) {
+    alert("فضلاً أكملوا جميع البيانات");
+    return;
+  }
+
+  const button = form.querySelector(".submit");
+
+  button.disabled = true;
+  button.textContent = "جارٍ إرسال المشاركة...";
+
+  try {
+
+    await collection.add({
+
+      parentName: parent,
+      studentName: student,
+      message: message,
+      createdAt: firebase.firestore.FieldValue.serverTimestamp()
+
+    });
+
+    form.reset();
+
+    success.style.display = "block";
+
+    button.textContent = "تم إرسال المشاركة ✓";
+
+    setTimeout(() => {
+      success.style.display = "none";
+      button.disabled = false;
+      button.textContent = "إرسال المشاركة 🇸🇦";
+    }, 4000);
+
+  } catch(error) {
+
+    console.error(error);
+
+    alert("حدث خطأ أثناء الإرسال، حاولي مرة أخرى");
+
+    button.disabled = false;
+    button.textContent = "إرسال المشاركة 🇸🇦";
+
+  }
+
+});
+
+// عرض المشاركات لجميع الزوار مباشرة
+
+collection
+  .orderBy("createdAt", "desc")
+  .onSnapshot(snapshot => {
+
+    cards.innerHTML = "";
+
+    count.textContent = snapshot.size;
+
+    if (snapshot.empty) {
+
+      cards.innerHTML = `
+        <div class="empty">
+          🇸🇦 ننتظر أولى بصماتكم الوطنية...
+        </div>
+      `;
+
+      return;
+
+    }
+
+    snapshot.forEach(doc => {
+
+      const data = doc.data();
+
+      const card = document.createElement("div");
+      card.className = "card";
+
+      const title = document.createElement("h3");
+      title.textContent = "🇸🇦 أسرة " + data.studentName;
+
+      const parent = document.createElement("div");
+      parent.className = "parent";
+      parent.textContent = "ولي الأمر: " + data.parentName;
+
+      const message = document.createElement("div");
+      message.className = "message";
+      message.textContent = data.message;
+
+      card.appendChild(title);
+      card.appendChild(parent);
+      card.appendChild(message);
+
+      cards.appendChild(card);
+
+    });
+
+  }, error => {
+
+    console.error(error);
+
+    cards.innerHTML = `
+      <div class="empty">
+        تعذر تحميل المشاركات حاليًا.
+      </div>
+    `;
+
+  });
+
+</script>
+
+</script>
+
+</body>
+</html>
